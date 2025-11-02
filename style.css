@@ -1,0 +1,177 @@
+/* ========== RESET DASAR ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f0f8ff;
+  color: #022b3a;
+  line-height: 1.6;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+  background: linear-gradient(90deg, #006994, #009dc4);
+  color: white;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #ff4b4b;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffb3b3;
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 7rem 2rem;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 45, 75, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: auto;
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  background: #ff4b4b;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff7373;
+  transform: scale(1.05);
+}
+
+/* ========== INFORMASI SECTION ========== */
+.informasi {
+  padding: 4rem 0;
+  background-color: #e9f6fa;
+}
+
+.informasi .container {
+  width: 90%;
+  margin: auto;
+}
+
+.informasi h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #004e75;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.info-item {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.info-item:hover {
+  transform: translateY(-5px);
+}
+
+.info-item h3 {
+  color: #006994;
+  margin-bottom: 1rem;
+}
+
+/* ========== TENTANG SECTION ========== */
+.tentang {
+  padding: 4rem 0;
+  text-align: center;
+  background-color: #f5fcff;
+}
+
+.tentang h2 {
+  color: #004e75;
+  margin-bottom: 1.5rem;
+}
+
+.tentang p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 1.05rem;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background: #002d4b;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+
+footer {
+  border-top: 2px solid #004e75;
+}
+

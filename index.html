@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RedSnipper - Monitoring Budidaya Kakap Merah Teluk Banten</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">RedSnipper</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#peta">Peta</a></li>
+          <li><a href="#informasi">Informasi</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Monitoring & Informasi Budidaya Kakap Merah</h2>
+      <p>Platform berbasis web untuk mengamati, menganalisis, dan mengelola data budidaya Kakap Merah di Teluk Banten.</p>
+      <a href="#peta" class="btn">Lihat Peta Lokasi</a>
+    </div>
+  </section>
+
+  <!-- PETA SECTION -->
+  <section id="peta" class="peta">
+    <div class="container">
+      <h2>Peta Monitoring Teluk Banten</h2>
+      <div id="map"></div>
+    </div>
+  </section>
+
+  <!-- INFORMASI SECTION -->
+  <section id="informasi" class="informasi">
+    <div class="container">
+      <h2>Informasi Budidaya</h2>
+      <div class="info-grid">
+        <div class="info-item">
+          <h3>Teluk Banten</h3>
+          <p>
+            Teluk Banten merupakan salah satu kawasan pesisir penting di Provinsi Banten yang memiliki keanekaragaman hayati tinggi.
+            Daerah ini menjadi lokasi potensial untuk kegiatan perikanan dan budidaya laut, termasuk pengembangan Kakap Merah.
+            Kondisi perairannya yang relatif tenang dan kaya nutrien mendukung pertumbuhan ikan laut ekonomis penting.
+          </p>
+        </div>
+        <div class="info-item">
+          <h3>Kakap Merah</h3>
+          <p>
+            Kakap Merah (<em>Lutjanus argentimaculatus</em>) dikenal sebagai ikan konsumsi bernilai tinggi dengan permintaan pasar yang stabil.
+            Spesies ini umumnya dibudidayakan di perairan laut dangkal dan memerlukan pengelolaan kualitas air yang baik untuk pertumbuhan optimal.
+            Melalui RedSnipper, data budidaya seperti suhu, salinitas, dan lokasi dapat dimonitor secara digital.
+          </p>
+        </div>
+      </div>
+      <h3 style="margin-top: 30px;">Suhu Permukaan Laut (SST) Teluk Banten:</h3>
+      <h2><span id="sstValue">Loading...</span></h2>
+    </div>
+  </section>
+
+  <!-- TENTANG SECTION -->
+  <section id="tentang" class="tentang">
+    <div class="container">
+      <h2>Tentang RedSnipper</h2>
+      <p>
+        RedSnipper merupakan proyek integratif mahasiswa Sistem Informasi Kelautan yang menggabungkan berbagai disiplin ilmu:
+        penginderaan jauh sumberdaya pesisir, ekologi perairan, sistem basis data, dan pengembangan perangkat lunak.
+        Tujuan utama sistem ini adalah menghadirkan inovasi dalam pemantauan budidaya Kakap Merah berbasis data spasial di Teluk Banten.
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 RedSnipper | Sistem Informasi Kelautan - Universitas Pendidikan Indonesia</p>
+  </footer>
+
+  <!-- SCRIPT di bawah body -->
+  <script>
+    async function getSST() {
+      const response = await fetch("http://127.0.0.1:5050/api/sst");
+      const data = await response.json();
+      document.getElementById("sstValue").innerText = `${data.sst} °C`;
+    }
+
+    getSST();
+  </script>
+</body>
+</html>
